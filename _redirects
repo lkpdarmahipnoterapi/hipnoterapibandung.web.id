@@ -1,5 +1,7 @@
-# Redirect old root/index to the main SEO homepage
-/  /hipnoterapi-bandung  301!
+# Beranda sekarang di "/" — alamat lama dialihkan ke sana
+/hipnoterapi-bandung       /  301!
+/hipnoterapi-bandung.html  /  301!
+/index.html                /  301!
 
 # Consolidate near-duplicate topic pages (keyword cannibalization fix)
 /berapa-sesi-hipnoterapi-yang-dibutuhkan.html  /blog/berapa-kali-sesi-hipnoterapi-dibutuhkan  301!
@@ -20,3 +22,42 @@
 # URL lama (era WordPress) yang masih terindeks Google
 /hipnoterapi-biaya   /paket-investasi  301
 /hipnoterapi-biaya/  /paket-investasi  301
+
+
+# URL artikel lama di tingkat akar -> /blog/ (Nov 2026)
+/apa-itu-hipnoterapi-mitos-vs-fakta  /blog/apa-itu-hipnoterapi-mitos-vs-fakta  301
+/apa-yang-terjadi-saat-sesi-hipnoterapi-pertama  /blog/apa-yang-terjadi-saat-sesi-hipnoterapi-pertama  301
+/cara-menyembuhkan-luka-batin  /blog/cara-menyembuhkan-luka-batin  301
+/hipnoterapi-untuk-depresi  /blog/hipnoterapi-untuk-depresi  301
+/hipnoterapi-vs-psikolog  /blog/hipnoterapi-vs-psikolog  301
+/hipnoterapi-vs-psikolog-vs-psikiater  /blog/hipnoterapi-vs-psikolog-vs-psikiater  301
+/inner-child-adalah  /blog/inner-child-adalah  301
+/insomnia-kronis-hipnoterapi-tidur-nyenyak  /blog/insomnia-kronis-hipnoterapi-tidur-nyenyak  301
+/kenapa-warga-batununggal-mencari-terapi-kecemasan  /blog/kenapa-warga-batununggal-mencari-terapi-kecemasan  301
+/kenapa-warga-majalaya-memendam-tekanan-emosional  /blog/kenapa-warga-majalaya-memendam-tekanan-emosional  301
+/kenapa-warga-ujungberung-kelelahan-emosional  /blog/kenapa-warga-ujungberung-kelelahan-emosional  301
+/kisah-klien-inner-child-pola-hubungan  /blog/kisah-klien-inner-child-pola-hubungan  301
+/kisah-klien-kecemasan-trauma-emosional  /blog/kisah-klien-kecemasan-trauma-emosional  301
+/kisah-klien-pulih-kecemasan-sosial  /blog/kisah-klien-pulih-kecemasan-sosial  301
+/luka-batin-adalah  /blog/luka-batin-adalah  301
+/luka-batin-akibat-orang-tua  /blog/luka-batin-akibat-orang-tua  301
+/luka-batin-berapa-lama-sembuh  /blog/luka-batin-berapa-lama-sembuh  301
+/luka-batin-dalam-hubungan  /blog/luka-batin-dalam-hubungan  301
+/luka-batin-dan-kecemasan  /blog/luka-batin-dan-kecemasan  301
+/luka-batin-vs-sakit-hati  /blog/luka-batin-vs-sakit-hati  301
+/mitos-hipnoterapi  /blog/mitos-hipnoterapi  301
+/penyebab-insomnia-kronis  /blog/penyebab-insomnia-kronis  301
+/studi-kasus-luka-batin  /blog/studi-kasus-luka-batin  301
+/studi-kasus-trauma-healing  /blog/studi-kasus-trauma-healing  301
+/tahapan-trauma-healing  /blog/tahapan-trauma-healing  301
+/tanda-luka-batin  /blog/tanda-luka-batin  301
+/tanda-luka-batin-sembuh  /blog/tanda-luka-batin-sembuh  301
+/tanda-trauma-healing-berhasil  /blog/tanda-trauma-healing-berhasil  301
+/trauma-healing-adalah  /blog/trauma-healing-adalah  301
+/trauma-healing-bandung  /blog/trauma-healing-bandung  301
+/trauma-healing-berapa-lama  /blog/trauma-healing-berapa-lama  301
+/trauma-healing-hipnoterapi  /blog/trauma-healing-hipnoterapi  301
+/trauma-healing-mandiri  /blog/trauma-healing-mandiri  301
+/trauma-healing-vs-move-on  /blog/trauma-healing-vs-move-on  301
+/trauma-masa-kecil-healing  /blog/trauma-masa-kecil-healing  301
+/trauma-masa-kecil-kapan-ke-hipnoterapis  /blog/trauma-masa-kecil-kapan-ke-hipnoterapis  301
