@@ -20,7 +20,7 @@
 
     // Mode 1 — pakai GAMBAR (isi path/URL gambar, mis. "/img/banner-promo.jpg").
     // Kosongkan "" untuk memakai Mode 2 (teks).
-    gambar: "/media/banner_darma_web.jpg",
+    gambar: "/images/banner_darma_web.jpg",
     gambarAlt: "Promo Hipnoterapi Bandung",
 
     // Mode 2 — pakai TEKS (dipakai jika gambar kosong)
